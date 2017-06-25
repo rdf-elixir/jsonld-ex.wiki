@@ -1,1 +1,1 @@
-Welcome to the jsonld-ex wiki!
+Welcome to the JSON-LD.ex wiki!
