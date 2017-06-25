@@ -10,7 +10,7 @@ All tests passing.
 
 ### Expansion
 
-- [Issue #1]() causes the following tests to fail. Note that actually correct values are produced, but the ordering is different, which from a graph perspective is irrelevant.
+- [Issue #1](https://github.com/marcelotto/jsonld-ex/issues/1) causes the following tests to fail. Note that actually correct values are produced, but the ordering is different, which from a graph perspective is irrelevant.
   - _Test 0034 - Multiple properties expanding to the same IRI_
   - _Test 0035 - Language maps with @vocab, default language, and colliding property_
   - _Test 0038 - Expanding blank node labels_
@@ -19,7 +19,7 @@ All tests passing.
 
 ### Flattening
 
-- [Issue #1]() causes the following tests to fail. Note that actually correct values are produced, but the ordering is different, which from a graph perspective is irrelevant.
+- [Issue #1](https://github.com/marcelotto/jsonld-ex/issues/1) causes the following tests to fail. Note that actually correct values are produced, but the ordering is different, which from a graph perspective is irrelevant.
   - _Test 0034 - Multiple properties expanding to the same IRI_
   - _Test 0035 - Language maps with @vocab, default language, and colliding property_
   - _Test 0038 - Flattening blank node labels_
@@ -37,7 +37,7 @@ All tests except the ones using remote documents (0002, 0003, 0004, 0005) are pa
 
 ### Transform JSON-LD to RDF
 
-- _Test 0118 - produce generalized RDF flag_: This is also caused by [Issue #1](). The different ordering during expansion causes the generation of different blank nodes, but the produced graph is isomorph to test graph.
+- _Test 0118 - produce generalized RDF flag_: This is also caused by [Issue #1](https://github.com/marcelotto/jsonld-ex/issues/1). The different ordering during expansion causes the generation of different blank nodes, but the produced graph is isomorph to test graph.
 - _Test 0102 - Various relative IRIs with with @base_: The incomplete Elixir implementation of the URI merge algorithm from RFC3986, section 5.2.2, causes one of the relative URIs of this test to be expanded to a wrong URI. [Pull request #6208 of Elixir](https://github.com/elixir-lang/elixir/pull/6208) should fix this and will probably be rolled out with Elixir 1.5.
 
 
